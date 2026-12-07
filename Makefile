@@ -46,10 +46,10 @@ SRCS = ft_memset.c \
 	ft_lstiter.c \
 	ft_lstmap.c
 
+all: $(NAME)
+
 $(NAME): $(OBJS)
 	ar rcs $(NAME) $(OBJS)
-	
-all: $(NAME)
 
 clean:
 	rm -rf $(OBJS)
