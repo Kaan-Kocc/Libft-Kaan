@@ -1,0 +1,6 @@
+*.o
+libft.a
+a.out
+*.dSYM/
+.DS_Store
+.vscode/
