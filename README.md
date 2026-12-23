@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="assets/logo.png" alt="libft logo" width="320">
+
 # Libft
 
 **My own C library, rebuilt from scratch at 42 İstanbul.**
