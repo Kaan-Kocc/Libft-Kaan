@@ -18,6 +18,8 @@ char	*ft_strtrim(char const *s1, char const *set)
 	int		end;
 	char	*str;
 
+	if (!s1 || !set)
+		return (NULL);
 	start = 0;
 	end = ft_strlen(s1) - 1;
 	while (ft_strchr(set, s1[start]) && start <= end)
